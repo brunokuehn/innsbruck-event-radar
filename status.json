@@ -1,10 +1,10 @@
 {
- "lauf": "2026-11-28T13:05:04+00:00",
- "termine": 1645,
+ "lauf": "2026-11-29T13:29:52+00:00",
+ "termine": 1605,
  "serientermine": 123,
- "neu": 94,
+ "neu": 92,
  "quellen_aktiv": 72,
- "quellen_mit_treffern": 39,
+ "quellen_mit_treffern": 38,
  "quellen_mit_fehler": 0,
  "quellen": [
   {
@@ -12,8 +12,8 @@
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 269,
-   "uebernommen": 256,
+   "gefunden": 254,
+   "uebernommen": 241,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -22,9 +22,9 @@
     "kein Ort im Umkreis genannt": 13
    },
    "brauchtum": {
-    "Advent- und Perchtenbrauch": 7,
-    "Trachten": 2,
+    "Advent- und Perchtenbrauch": 4,
     "Volksmusik": 8,
+    "Trachten": 2,
     "Blasmusik": 1
    }
   },
@@ -33,8 +33,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 855,
-   "uebernommen": 838,
+   "gefunden": 835,
+   "uebernommen": 818,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -55,8 +55,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 258,
-   "uebernommen": 257,
+   "gefunden": 251,
+   "uebernommen": 250,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -73,8 +73,8 @@
    "url": "https://www.meinbezirk.at/event/innsbruck/list",
    "aktiv": true,
    "strategie": "meinbezirk",
-   "gefunden": 28,
-   "uebernommen": 25,
+   "gefunden": 27,
+   "uebernommen": 24,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -89,15 +89,15 @@
    "url": "https://www.innsbrucktermine.at",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 23,
-   "uebernommen": 23,
+   "gefunden": 24,
+   "uebernommen": 24,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {},
    "brauchtum": {
-    "Advent- und Perchtenbrauch": 4
+    "Advent- und Perchtenbrauch": 2
    }
   },
   {
@@ -105,8 +105,8 @@
    "url": "https://www.eventfinder.at/veranstaltungen-innsbruck.php",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 61,
-   "uebernommen": 59,
+   "gefunden": 64,
+   "uebernommen": 62,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -122,16 +122,17 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 10,
-   "uebernommen": 7,
+   "uebernommen": 9,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2,
-    "ausserhalb: landeck": 1
+    "kein Ort im Umkreis genannt": 1
    },
-   "brauchtum": {}
+   "brauchtum": {
+    "Advent- und Perchtenbrauch": 1
+   }
   },
   {
    "quelle": "Stadt Innsbruck",
@@ -169,14 +170,14 @@
    "aktiv": true,
    "strategie": "congress",
    "gefunden": 188,
-   "uebernommen": 121,
+   "uebernommen": 118,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 65,
-    "Universitaetsinterna": 2
+    "ausserhalb des Zeitfensters": 69,
+    "Universitaetsinterna": 1
    },
    "brauchtum": {
     "Blasmusik": 4,
@@ -216,12 +217,12 @@
    "url": "https://www.pmk.or.at/de/events",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 17,
-   "uebernommen": 17,
+   "gefunden": 16,
+   "uebernommen": 16,
    "fehler": "",
    "grund": "",
    "hinweis": "",
-   "zeiten_nachgetragen": 15,
+   "zeiten_nachgetragen": 14,
    "verworfen": {},
    "brauchtum": {}
   },
@@ -230,14 +231,14 @@
    "url": "https://www.diebaeckerei.at/programm",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 32,
+   "gefunden": 29,
    "uebernommen": 28,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 4
+    "ausserhalb des Zeitfensters": 1
    },
    "brauchtum": {}
   },
@@ -246,14 +247,14 @@
    "url": "https://www.treibhaus.at/programm.ics",
    "aktiv": true,
    "strategie": "ics",
-   "gefunden": 92,
+   "gefunden": 93,
    "uebernommen": 60,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 32
+    "ausserhalb des Zeitfensters": 33
    },
    "brauchtum": {
     "Schlager": 1
@@ -264,8 +265,8 @@
    "url": "https://www.music-hall.at/veranstaltungen/aktuelleveranstaltungen.html",
    "aktiv": true,
    "strategie": "microdata",
-   "gefunden": 31,
-   "uebernommen": 30,
+   "gefunden": 30,
+   "uebernommen": 29,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -540,8 +541,8 @@
    "url": "https://www.landestheater.at/spielplan",
    "aktiv": true,
    "strategie": "landestheater",
-   "gefunden": 5,
-   "uebernommen": 5,
+   "gefunden": 2,
+   "uebernommen": 2,
    "fehler": "",
    "grund": "",
    "hinweis": "Die einzige Quelle, die gerendert geholt wird. Ohne Browser steht im HTML kein einziger Termin, mit Browser das ganze Programm -- gemessen 32.000 gegen 160.000 Zeichen. Geholt werden die naechsten 25 Vorstellungen; dahinter verbirgt eine Schaltflaeche \"MEHR LADEN\" den Rest der Spielzeit, und die verlangt einen Klick, den --dump-dom nicht geben kann. Ein mitwanderndes Fenster also, kein Saisonabzug.",
@@ -568,8 +569,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 17,
-   "uebernommen": 17,
+   "gefunden": 15,
+   "uebernommen": 15,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -654,8 +655,8 @@
    "url": "https://www.tiroler-landesmuseen.at/besuch/veranstaltungen/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 11,
-   "uebernommen": 8,
+   "gefunden": 12,
+   "uebernommen": 9,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -670,8 +671,8 @@
    "url": "https://www.haus-der-musik-innsbruck.at/kalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 8,
-   "uebernommen": 7,
+   "gefunden": 9,
+   "uebernommen": 8,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -847,8 +848,8 @@
    "url": "https://www.runme.at/laufkalender/tirol/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 28,
-   "uebernommen": 4,
+   "gefunden": 29,
+   "uebernommen": 5,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -937,12 +938,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 7,
-   "uebernommen": 6,
+   "uebernommen": 5,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
+    "ausserhalb des Zeitfensters": 1,
     "Fliesstext statt Titel": 1
    },
    "brauchtum": {}
@@ -1027,12 +1029,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 3,
-   "uebernommen": 3,
+   "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 3
+   },
    "brauchtum": {}
   },
   {
@@ -1303,12 +1307,12 @@
    "url": "https://www.meine-flohmarkt-termine.de/ort/innsbruck",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 11,
-   "uebernommen": 11,
+   "gefunden": 10,
+   "uebernommen": 10,
    "fehler": "",
    "grund": "",
    "hinweis": "",
-   "zeiten_nachgetragen": 11,
+   "zeiten_nachgetragen": 10,
    "verworfen": {},
    "brauchtum": {}
   },
@@ -1317,14 +1321,14 @@
    "url": "https://www.wasmachma.at/events/bundesland/tirol/flohmarkt",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 5,
+   "gefunden": 3,
    "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 5
+    "kein Ort im Umkreis genannt": 3
    },
    "brauchtum": {}
   },
