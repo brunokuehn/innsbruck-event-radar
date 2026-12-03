@@ -1,10 +1,10 @@
 {
- "lauf": "2026-12-01T22:44:33+00:00",
- "termine": 1604,
+ "lauf": "2026-12-03T03:54:50+00:00",
+ "termine": 1561,
  "serientermine": 123,
- "neu": 131,
+ "neu": 106,
  "quellen_aktiv": 72,
- "quellen_mit_treffern": 40,
+ "quellen_mit_treffern": 39,
  "quellen_mit_fehler": 0,
  "quellen": [
   {
@@ -12,14 +12,14 @@
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 258,
-   "uebernommen": 244,
+   "gefunden": 249,
+   "uebernommen": 236,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 14
+    "kein Ort im Umkreis genannt": 13
    },
    "brauchtum": {
     "Volksmusik": 8,
@@ -33,14 +33,14 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 802,
-   "uebernommen": 785,
+   "gefunden": 776,
+   "uebernommen": 760,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 14,
+    "ausserhalb des Zeitfensters": 13,
     "ausserhalb: kufstein": 2,
     "ausserhalb: reutte": 1
    },
@@ -55,8 +55,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 253,
-   "uebernommen": 252,
+   "gefunden": 250,
+   "uebernommen": 249,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -75,13 +75,13 @@
    "aktiv": true,
    "strategie": "meinbezirk",
    "gefunden": 28,
-   "uebernommen": 26,
+   "uebernommen": 25,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2
+    "kein Ort im Umkreis genannt": 3
    },
    "brauchtum": {}
   },
@@ -90,8 +90,8 @@
    "url": "https://www.innsbrucktermine.at",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 22,
-   "uebernommen": 20,
+   "gefunden": 23,
+   "uebernommen": 21,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -108,8 +108,8 @@
    "url": "https://www.eventfinder.at/veranstaltungen-innsbruck.php",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 65,
-   "uebernommen": 63,
+   "gefunden": 64,
+   "uebernommen": 62,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -124,8 +124,8 @@
    "url": "https://www.freizeit-tirol.at/freizeit-events/eventkalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 10,
-   "uebernommen": 8,
+   "gefunden": 11,
+   "uebernommen": 9,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -133,7 +133,9 @@
    "verworfen": {
     "kein Ort im Umkreis genannt": 2
    },
-   "brauchtum": {}
+   "brauchtum": {
+    "Advent- und Perchtenbrauch": 1
+   }
   },
   {
    "quelle": "Stadt Innsbruck",
@@ -154,8 +156,8 @@
    "url": "https://www.olympiaworld.at/events-tickets/",
    "aktiv": true,
    "strategie": "microdata",
-   "gefunden": 45,
-   "uebernommen": 42,
+   "gefunden": 44,
+   "uebernommen": 41,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -232,13 +234,15 @@
    "url": "https://www.diebaeckerei.at/programm",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 29,
+   "gefunden": 31,
    "uebernommen": 29,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 2
+   },
    "brauchtum": {}
   },
   {
@@ -246,13 +250,15 @@
    "url": "https://www.treibhaus.at/programm.ics",
    "aktiv": true,
    "strategie": "ics",
-   "gefunden": 76,
-   "uebernommen": 76,
+   "gefunden": 75,
+   "uebernommen": 74,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 1
+   },
    "brauchtum": {
     "Schlager": 1
    }
@@ -263,14 +269,12 @@
    "aktiv": true,
    "strategie": "microdata",
    "gefunden": 30,
-   "uebernommen": 29,
+   "uebernommen": 30,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 1
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -566,8 +570,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 5,
-   "uebernommen": 5,
+   "gefunden": 14,
+   "uebernommen": 14,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -652,8 +656,8 @@
    "url": "https://www.tiroler-landesmuseen.at/besuch/veranstaltungen/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 13,
-   "uebernommen": 10,
+   "gefunden": 14,
+   "uebernommen": 11,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -668,8 +672,8 @@
    "url": "https://www.haus-der-musik-innsbruck.at/kalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 8,
-   "uebernommen": 8,
+   "gefunden": 7,
+   "uebernommen": 7,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -770,12 +774,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 1,
-   "uebernommen": 1,
+   "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 1
+   },
    "brauchtum": {}
   },
   {
@@ -783,8 +789,8 @@
    "url": "https://stadtbibliothek.innsbruck.gv.at/de/programm/veranstaltungskalender/5-0.html",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 6,
-   "uebernommen": 6,
+   "gefunden": 5,
+   "uebernommen": 5,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -797,8 +803,8 @@
    "url": "https://www.uibk.ac.at/de/events/",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 133,
-   "uebernommen": 129,
+   "gefunden": 126,
+   "uebernommen": 122,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -903,12 +909,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 8,
-   "uebernommen": 8,
+   "uebernommen": 7,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 1
+   },
    "brauchtum": {}
   },
   {
@@ -1057,7 +1065,8 @@
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "Fliesstext statt Titel": 2,
+    "ausserhalb des Zeitfensters": 1,
+    "Fliesstext statt Titel": 1,
     "Hinweis der Seite statt Titel": 2
    },
    "brauchtum": {}
@@ -1184,8 +1193,8 @@
    "url": "https://startup.tirol/events/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 6,
-   "uebernommen": 6,
+   "gefunden": 5,
+   "uebernommen": 5,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1198,15 +1207,14 @@
    "url": "https://www.standort-tirol.at/veranstaltungen",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 13,
+   "gefunden": 11,
    "uebernommen": 4,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb: muenchen": 1,
-    "kein Ort im Umkreis genannt": 8
+    "kein Ort im Umkreis genannt": 7
    },
    "brauchtum": {}
   },
