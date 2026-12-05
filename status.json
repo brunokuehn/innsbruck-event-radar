@@ -1,8 +1,8 @@
 {
- "lauf": "2026-12-04T05:19:28+00:00",
- "termine": 1608,
+ "lauf": "2026-12-05T13:25:31+00:00",
+ "termine": 1597,
  "serientermine": 123,
- "neu": 186,
+ "neu": 150,
  "quellen_aktiv": 72,
  "quellen_mit_treffern": 39,
  "quellen_mit_fehler": 0,
@@ -12,8 +12,8 @@
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 247,
-   "uebernommen": 223,
+   "gefunden": 243,
+   "uebernommen": 219,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -22,9 +22,9 @@
     "kein Ort im Umkreis genannt": 24
    },
    "brauchtum": {
-    "Advent- und Perchtenbrauch": 3,
-    "Trachten": 2,
+    "Advent- und Perchtenbrauch": 2,
     "Volksmusik": 8,
+    "Trachten": 2,
     "Blasmusik": 1
    }
   },
@@ -33,16 +33,17 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 817,
-   "uebernommen": 801,
+   "gefunden": 826,
+   "uebernommen": 810,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 13,
     "ausserhalb: kufstein": 2,
-    "ausserhalb: reutte": 1
+    "ausserhalb: reutte": 1,
+    "ausserhalb: salzburg": 1,
+    "ausserhalb des Zeitfensters": 12
    },
    "brauchtum": {
     "Blasmusik": 2,
@@ -55,8 +56,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 263,
-   "uebernommen": 262,
+   "gefunden": 252,
+   "uebernommen": 251,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -74,14 +75,14 @@
    "url": "https://www.meinbezirk.at/event/innsbruck/list",
    "aktiv": true,
    "strategie": "meinbezirk",
-   "gefunden": 26,
+   "gefunden": 27,
    "uebernommen": 23,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 3
+    "kein Ort im Umkreis genannt": 4
    },
    "brauchtum": {}
   },
@@ -98,7 +99,7 @@
    "zeiten_nachgetragen": 0,
    "verworfen": {},
    "brauchtum": {
-    "Advent- und Perchtenbrauch": 1
+    "Advent- und Perchtenbrauch": 2
    }
   },
   {
@@ -122,14 +123,15 @@
    "url": "https://www.freizeit-tirol.at/freizeit-events/eventkalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 11,
-   "uebernommen": 8,
+   "gefunden": 15,
+   "uebernommen": 12,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 3
+    "kein Ort im Umkreis genannt": 2,
+    "ausserhalb: ellmau": 1
    },
    "brauchtum": {
     "Advent- und Perchtenbrauch": 1
@@ -155,13 +157,13 @@
    "aktiv": true,
    "strategie": "microdata",
    "gefunden": 44,
-   "uebernommen": 41,
+   "uebernommen": 40,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 3
+    "ausserhalb des Zeitfensters": 4
    },
    "brauchtum": {}
   },
@@ -171,13 +173,13 @@
    "aktiv": true,
    "strategie": "congress",
    "gefunden": 205,
-   "uebernommen": 135,
+   "uebernommen": 133,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 69,
+    "ausserhalb des Zeitfensters": 71,
     "Universitaetsinterna": 1
    },
    "brauchtum": {
@@ -218,12 +220,12 @@
    "url": "https://www.pmk.or.at/de/events",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 15,
-   "uebernommen": 15,
+   "gefunden": 14,
+   "uebernommen": 14,
    "fehler": "",
    "grund": "",
    "hinweis": "",
-   "zeiten_nachgetragen": 14,
+   "zeiten_nachgetragen": 13,
    "verworfen": {},
    "brauchtum": {}
   },
@@ -232,15 +234,13 @@
    "url": "https://www.diebaeckerei.at/programm",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 31,
-   "uebernommen": 30,
+   "gefunden": 33,
+   "uebernommen": 33,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 1
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -249,13 +249,13 @@
    "aktiv": true,
    "strategie": "ics",
    "gefunden": 75,
-   "uebernommen": 73,
+   "uebernommen": 72,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 2
+    "ausserhalb des Zeitfensters": 3
    },
    "brauchtum": {
     "Schlager": 1
@@ -670,8 +670,8 @@
    "url": "https://www.haus-der-musik-innsbruck.at/kalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 7,
-   "uebernommen": 7,
+   "gefunden": 8,
+   "uebernommen": 8,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -787,8 +787,8 @@
    "url": "https://stadtbibliothek.innsbruck.gv.at/de/programm/veranstaltungskalender/5-0.html",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 7,
-   "uebernommen": 7,
+   "gefunden": 6,
+   "uebernommen": 6,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1205,8 +1205,8 @@
    "url": "https://www.standort-tirol.at/veranstaltungen",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 7,
-   "uebernommen": 3,
+   "gefunden": 6,
+   "uebernommen": 2,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1221,15 +1221,13 @@
    "url": "https://www.mci.edu/de/hochschule/events",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 8,
+   "gefunden": 6,
    "uebernommen": 6,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 5,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 2
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -1353,14 +1351,14 @@
    "url": "https://www.markthalle-innsbruck.at",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 2,
+   "gefunden": 1,
    "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "Fliesstext statt Titel": 2
+    "Fliesstext statt Titel": 1
    },
    "brauchtum": {}
   },
