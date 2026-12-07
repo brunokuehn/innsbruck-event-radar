@@ -1,8 +1,8 @@
 {
- "lauf": "2026-12-06T13:37:34+00:00",
- "termine": 1561,
+ "lauf": "2026-12-07T15:26:51+00:00",
+ "termine": 1544,
  "serientermine": 123,
- "neu": 95,
+ "neu": 110,
  "quellen_aktiv": 72,
  "quellen_mit_treffern": 40,
  "quellen_mit_fehler": 1,
@@ -12,17 +12,16 @@
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 235,
-   "uebernommen": 211,
+   "gefunden": 231,
+   "uebernommen": 209,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 24
+    "kein Ort im Umkreis genannt": 22
    },
    "brauchtum": {
-    "Advent- und Perchtenbrauch": 1,
     "Volksmusik": 8,
     "Trachten": 2,
     "Blasmusik": 1
@@ -33,8 +32,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 807,
-   "uebernommen": 791,
+   "gefunden": 782,
+   "uebernommen": 767,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -43,7 +42,7 @@
     "ausserhalb: kufstein": 2,
     "ausserhalb: reutte": 1,
     "ausserhalb: salzburg": 1,
-    "ausserhalb des Zeitfensters": 12
+    "ausserhalb des Zeitfensters": 11
    },
    "brauchtum": {
     "Blasmusik": 2,
@@ -56,8 +55,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 246,
-   "uebernommen": 245,
+   "gefunden": 239,
+   "uebernommen": 238,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -66,7 +65,6 @@
     "ausserhalb: mittenwald": 1
    },
    "brauchtum": {
-    "Advent- und Perchtenbrauch": 1,
     "Volksmusik": 1
    }
   },
@@ -91,16 +89,17 @@
    "url": "https://www.innsbrucktermine.at",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 23,
+   "gefunden": 25,
    "uebernommen": 23,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 2
+   },
    "brauchtum": {
-    "Volksmusik": 1,
-    "Advent- und Perchtenbrauch": 2
+    "Volksmusik": 1
    }
   },
   {
@@ -124,16 +123,14 @@
    "url": "https://www.freizeit-tirol.at/freizeit-events/eventkalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 12,
-   "uebernommen": 8,
+   "gefunden": 10,
+   "uebernommen": 9,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2,
-    "ausserhalb: pertisau": 1,
-    "ausserhalb: reutte": 1
+    "kein Ort im Umkreis genannt": 1
    },
    "brauchtum": {}
   },
@@ -156,14 +153,14 @@
    "url": "https://www.olympiaworld.at/events-tickets/",
    "aktiv": true,
    "strategie": "microdata",
-   "gefunden": 42,
+   "gefunden": 41,
    "uebernommen": 38,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 4
+    "ausserhalb des Zeitfensters": 3
    },
    "brauchtum": {}
   },
@@ -173,13 +170,13 @@
    "aktiv": true,
    "strategie": "congress",
    "gefunden": 205,
-   "uebernommen": 133,
+   "uebernommen": 132,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 71,
+    "ausserhalb des Zeitfensters": 72,
     "Universitaetsinterna": 1
    },
    "brauchtum": {
@@ -220,12 +217,12 @@
    "url": "https://www.pmk.or.at/de/events",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 13,
-   "uebernommen": 13,
+   "gefunden": 15,
+   "uebernommen": 15,
    "fehler": "",
    "grund": "",
    "hinweis": "",
-   "zeiten_nachgetragen": 12,
+   "zeiten_nachgetragen": 13,
    "verworfen": {},
    "brauchtum": {}
   },
@@ -234,8 +231,8 @@
    "url": "https://www.diebaeckerei.at/programm",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 33,
-   "uebernommen": 32,
+   "gefunden": 32,
+   "uebernommen": 31,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -438,8 +435,8 @@
    "url": "https://www.bierstindl.eu/veranstaltungen",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 15,
-   "uebernommen": 15,
+   "gefunden": 14,
+   "uebernommen": 14,
    "fehler": "",
    "grund": "",
    "hinweis": "War wegen abgebrochener Verbindungen abgeschaltet. Beim Nachpruefen antwortete der Server wieder und die Heuristik fand 18 Termine -- Kabarett und Theater im Haus.",
@@ -570,8 +567,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 18,
-   "uebernommen": 18,
+   "gefunden": 16,
+   "uebernommen": 16,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -627,13 +624,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 243,
-   "uebernommen": 0,
+   "uebernommen": 1,
    "fehler": "",
    "grund": "",
    "hinweis": "Die Seite fuehrt das Archiv aller Ausgaben seit 2017; 242 von 243 Terminen liegen darum in der Vergangenheit. Kein Fehler.",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 243
+    "ausserhalb des Zeitfensters": 242
    },
    "brauchtum": {}
   },
@@ -672,8 +669,8 @@
    "url": "https://www.haus-der-musik-innsbruck.at/kalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 8,
-   "uebernommen": 8,
+   "gefunden": 9,
+   "uebernommen": 9,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -789,8 +786,8 @@
    "url": "https://stadtbibliothek.innsbruck.gv.at/de/programm/veranstaltungskalender/5-0.html",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 6,
-   "uebernommen": 6,
+   "gefunden": 7,
+   "uebernommen": 7,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -803,8 +800,8 @@
    "url": "https://www.uibk.ac.at/de/events/",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 119,
-   "uebernommen": 114,
+   "gefunden": 120,
+   "uebernommen": 115,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -959,7 +956,7 @@
    "strategie": "",
    "gefunden": 0,
    "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
@@ -1138,7 +1135,7 @@
    "strategie": "",
    "gefunden": 0,
    "uebernommen": 0,
-   "fehler": "",
+   "fehler": "HTTPError: HTTP Error 429: Too Many Requests",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
@@ -1308,12 +1305,12 @@
    "url": "https://www.meine-flohmarkt-termine.de/ort/innsbruck",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 8,
-   "uebernommen": 8,
+   "gefunden": 31,
+   "uebernommen": 31,
    "fehler": "",
    "grund": "",
    "hinweis": "",
-   "zeiten_nachgetragen": 8,
+   "zeiten_nachgetragen": 31,
    "verworfen": {},
    "brauchtum": {}
   },
@@ -1322,14 +1319,14 @@
    "url": "https://www.wasmachma.at/events/bundesland/tirol/flohmarkt",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 2,
+   "gefunden": 1,
    "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2
+    "kein Ort im Umkreis genannt": 1
    },
    "brauchtum": {}
   },
@@ -1383,17 +1380,15 @@
    "quelle": "Stadt Hall in Tirol",
    "url": "https://www.hall-in-tirol.at/Veranstaltungskalender",
    "aktiv": true,
-   "strategie": "gem2go",
-   "gefunden": 1,
-   "uebernommen": 1,
+   "strategie": "",
+   "gefunden": 0,
+   "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {},
-   "brauchtum": {
-    "Advent- und Perchtenbrauch": 1
-   }
+   "brauchtum": {}
   },
   {
    "quelle": "Gemeinde Zirl",
