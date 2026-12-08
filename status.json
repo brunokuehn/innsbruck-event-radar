@@ -1,10 +1,10 @@
 {
- "lauf": "2026-12-07T15:26:51+00:00",
- "termine": 1544,
+ "lauf": "2026-12-08T15:35:32+00:00",
+ "termine": 1522,
  "serientermine": 123,
- "neu": 110,
+ "neu": 71,
  "quellen_aktiv": 72,
- "quellen_mit_treffern": 40,
+ "quellen_mit_treffern": 39,
  "quellen_mit_fehler": 1,
  "quellen": [
   {
@@ -12,8 +12,8 @@
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 231,
-   "uebernommen": 209,
+   "gefunden": 230,
+   "uebernommen": 208,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -32,8 +32,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 782,
-   "uebernommen": 767,
+   "gefunden": 774,
+   "uebernommen": 759,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -55,8 +55,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 239,
-   "uebernommen": 238,
+   "gefunden": 229,
+   "uebernommen": 228,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -73,14 +73,14 @@
    "url": "https://www.meinbezirk.at/event/innsbruck/list",
    "aktiv": true,
    "strategie": "meinbezirk",
-   "gefunden": 29,
+   "gefunden": 30,
    "uebernommen": 25,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 4
+    "kein Ort im Umkreis genannt": 5
    },
    "brauchtum": {}
   },
@@ -107,8 +107,8 @@
    "url": "https://www.eventfinder.at/veranstaltungen-innsbruck.php",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 62,
-   "uebernommen": 61,
+   "gefunden": 63,
+   "uebernommen": 62,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -170,13 +170,13 @@
    "aktiv": true,
    "strategie": "congress",
    "gefunden": 205,
-   "uebernommen": 132,
+   "uebernommen": 131,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 72,
+    "ausserhalb des Zeitfensters": 73,
     "Universitaetsinterna": 1
    },
    "brauchtum": {
@@ -222,7 +222,7 @@
    "fehler": "",
    "grund": "",
    "hinweis": "",
-   "zeiten_nachgetragen": 13,
+   "zeiten_nachgetragen": 14,
    "verworfen": {},
    "brauchtum": {}
   },
@@ -248,13 +248,13 @@
    "aktiv": true,
    "strategie": "ics",
    "gefunden": 75,
-   "uebernommen": 71,
+   "uebernommen": 70,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 4
+    "ausserhalb des Zeitfensters": 5
    },
    "brauchtum": {
     "Schlager": 1
@@ -567,8 +567,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 16,
-   "uebernommen": 16,
+   "gefunden": 14,
+   "uebernommen": 14,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -624,13 +624,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 243,
-   "uebernommen": 1,
+   "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "Die Seite fuehrt das Archiv aller Ausgaben seit 2017; 242 von 243 Terminen liegen darum in der Vergangenheit. Kein Fehler.",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 242
+    "ausserhalb des Zeitfensters": 243
    },
    "brauchtum": {}
   },
@@ -800,8 +800,8 @@
    "url": "https://www.uibk.ac.at/de/events/",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 120,
-   "uebernommen": 115,
+   "gefunden": 117,
+   "uebernommen": 112,
    "fehler": "",
    "grund": "",
    "hinweis": "",
