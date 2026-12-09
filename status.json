@@ -1,25 +1,25 @@
 {
- "lauf": "2026-12-08T15:35:32+00:00",
- "termine": 1522,
+ "lauf": "2026-12-09T18:01:14+00:00",
+ "termine": 1528,
  "serientermine": 123,
- "neu": 71,
+ "neu": 112,
  "quellen_aktiv": 72,
  "quellen_mit_treffern": 39,
- "quellen_mit_fehler": 1,
+ "quellen_mit_fehler": 0,
  "quellen": [
   {
    "quelle": "Innsbruck Tourismus",
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 230,
-   "uebernommen": 208,
+   "gefunden": 228,
+   "uebernommen": 205,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 22
+    "kein Ort im Umkreis genannt": 23
    },
    "brauchtum": {
     "Volksmusik": 8,
@@ -32,8 +32,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 774,
-   "uebernommen": 759,
+   "gefunden": 766,
+   "uebernommen": 750,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -42,11 +42,11 @@
     "ausserhalb: kufstein": 2,
     "ausserhalb: reutte": 1,
     "ausserhalb: salzburg": 1,
-    "ausserhalb des Zeitfensters": 11
+    "ausserhalb des Zeitfensters": 12
    },
    "brauchtum": {
-    "Blasmusik": 2,
     "Schlager": 1,
+    "Blasmusik": 2,
     "Volksmusik": 1
    }
   },
@@ -55,8 +55,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 229,
-   "uebernommen": 228,
+   "gefunden": 227,
+   "uebernommen": 226,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -73,14 +73,14 @@
    "url": "https://www.meinbezirk.at/event/innsbruck/list",
    "aktiv": true,
    "strategie": "meinbezirk",
-   "gefunden": 30,
+   "gefunden": 28,
    "uebernommen": 25,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 5
+    "kein Ort im Umkreis genannt": 3
    },
    "brauchtum": {}
   },
@@ -124,13 +124,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 10,
-   "uebernommen": 9,
+   "uebernommen": 8,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 1
+    "kein Ort im Umkreis genannt": 1,
+    "ausserhalb: pertisau": 1
    },
    "brauchtum": {}
   },
@@ -153,14 +154,15 @@
    "url": "https://www.olympiaworld.at/events-tickets/",
    "aktiv": true,
    "strategie": "microdata",
-   "gefunden": 41,
-   "uebernommen": 38,
+   "gefunden": 42,
+   "uebernommen": 37,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 3
+    "ausserhalb des Zeitfensters": 4,
+    "ausserhalb: kufstein": 1
    },
    "brauchtum": {}
   },
@@ -170,13 +172,13 @@
    "aktiv": true,
    "strategie": "congress",
    "gefunden": 205,
-   "uebernommen": 131,
+   "uebernommen": 130,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 73,
+    "ausserhalb des Zeitfensters": 74,
     "Universitaetsinterna": 1
    },
    "brauchtum": {
@@ -231,15 +233,13 @@
    "url": "https://www.diebaeckerei.at/programm",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 32,
+   "gefunden": 31,
    "uebernommen": 31,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 1
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -247,8 +247,8 @@
    "url": "https://www.treibhaus.at/programm.ics",
    "aktiv": true,
    "strategie": "ics",
-   "gefunden": 75,
-   "uebernommen": 70,
+   "gefunden": 82,
+   "uebernommen": 77,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -265,8 +265,8 @@
    "url": "https://www.music-hall.at/veranstaltungen/aktuelleveranstaltungen.html",
    "aktiv": true,
    "strategie": "microdata",
-   "gefunden": 30,
-   "uebernommen": 30,
+   "gefunden": 29,
+   "uebernommen": 29,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -494,13 +494,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 26,
-   "uebernommen": 1,
+   "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 25
+    "ausserhalb des Zeitfensters": 26
    },
    "brauchtum": {}
   },
@@ -567,8 +567,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 14,
-   "uebernommen": 14,
+   "gefunden": 9,
+   "uebernommen": 9,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -653,8 +653,8 @@
    "url": "https://www.tiroler-landesmuseen.at/besuch/veranstaltungen/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 11,
-   "uebernommen": 8,
+   "gefunden": 13,
+   "uebernommen": 10,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1135,7 +1135,7 @@
    "strategie": "",
    "gefunden": 0,
    "uebernommen": 0,
-   "fehler": "HTTPError: HTTP Error 429: Too Many Requests",
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
@@ -1335,8 +1335,8 @@
    "url": "https://www.radlobby.at/tirol/radlboerse",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 3,
-   "uebernommen": 0,
+   "gefunden": 4,
+   "uebernommen": 1,
    "fehler": "",
    "grund": "",
    "hinweis": "Boersen im Maerz und April",
