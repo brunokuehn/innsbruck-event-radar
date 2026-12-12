@@ -1,29 +1,29 @@
 {
- "lauf": "2026-12-11T21:00:34+00:00",
- "termine": 1522,
+ "lauf": "2026-12-12T19:44:47+00:00",
+ "termine": 1499,
  "serientermine": 123,
- "neu": 114,
+ "neu": 80,
  "quellen_aktiv": 72,
- "quellen_mit_treffern": 38,
- "quellen_mit_fehler": 1,
+ "quellen_mit_treffern": 39,
+ "quellen_mit_fehler": 0,
  "quellen": [
   {
    "quelle": "Innsbruck Tourismus",
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 231,
-   "uebernommen": 205,
+   "gefunden": 227,
+   "uebernommen": 202,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 26
+    "kein Ort im Umkreis genannt": 25
    },
    "brauchtum": {
-    "Volksmusik": 8,
     "Trachten": 2,
+    "Volksmusik": 8,
     "Blasmusik": 1
    }
   },
@@ -32,8 +32,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 777,
-   "uebernommen": 762,
+   "gefunden": 753,
+   "uebernommen": 738,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -54,8 +54,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 268,
-   "uebernommen": 267,
+   "gefunden": 252,
+   "uebernommen": 251,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -73,13 +73,13 @@
    "aktiv": true,
    "strategie": "meinbezirk",
    "gefunden": 29,
-   "uebernommen": 27,
+   "uebernommen": 26,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2
+    "kein Ort im Umkreis genannt": 3
    },
    "brauchtum": {}
   },
@@ -96,7 +96,8 @@
    "zeiten_nachgetragen": 0,
    "verworfen": {},
    "brauchtum": {
-    "Volksmusik": 1
+    "Volksmusik": 1,
+    "Trachten": 1
    }
   },
   {
@@ -104,8 +105,8 @@
    "url": "https://www.eventfinder.at/veranstaltungen-innsbruck.php",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 62,
-   "uebernommen": 61,
+   "gefunden": 60,
+   "uebernommen": 59,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -120,15 +121,14 @@
    "url": "https://www.freizeit-tirol.at/freizeit-events/eventkalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 10,
-   "uebernommen": 7,
+   "gefunden": 12,
+   "uebernommen": 10,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2,
-    "ausserhalb: pertisau": 1
+    "kein Ort im Umkreis genannt": 2
    },
    "brauchtum": {}
   },
@@ -169,13 +169,13 @@
    "aktiv": true,
    "strategie": "congress",
    "gefunden": 208,
-   "uebernommen": 133,
+   "uebernommen": 132,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 74,
+    "ausserhalb des Zeitfensters": 75,
     "Universitaetsinterna": 1
    },
    "brauchtum": {
@@ -216,12 +216,12 @@
    "url": "https://www.pmk.or.at/de/events",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 16,
-   "uebernommen": 16,
+   "gefunden": 15,
+   "uebernommen": 15,
    "fehler": "",
    "grund": "",
    "hinweis": "",
-   "zeiten_nachgetragen": 15,
+   "zeiten_nachgetragen": 14,
    "verworfen": {},
    "brauchtum": {}
   },
@@ -231,13 +231,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 30,
-   "uebernommen": 29,
+   "uebernommen": 28,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 1
+    "ausserhalb des Zeitfensters": 2
    },
    "brauchtum": {}
   },
@@ -247,13 +247,13 @@
    "aktiv": true,
    "strategie": "ics",
    "gefunden": 83,
-   "uebernommen": 75,
+   "uebernommen": 73,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 8
+    "ausserhalb des Zeitfensters": 10
    },
    "brauchtum": {}
   },
@@ -564,8 +564,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 3,
-   "uebernommen": 3,
+   "gefunden": 7,
+   "uebernommen": 7,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -621,13 +621,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 243,
-   "uebernommen": 1,
+   "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "Die Seite fuehrt das Archiv aller Ausgaben seit 2017; 242 von 243 Terminen liegen darum in der Vergangenheit. Kein Fehler.",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 242
+    "ausserhalb des Zeitfensters": 243
    },
    "brauchtum": {}
   },
@@ -650,8 +650,8 @@
    "url": "https://www.tiroler-landesmuseen.at/besuch/veranstaltungen/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 13,
-   "uebernommen": 10,
+   "gefunden": 14,
+   "uebernommen": 11,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -797,8 +797,8 @@
    "url": "https://www.uibk.ac.at/de/events/",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 98,
-   "uebernommen": 93,
+   "gefunden": 94,
+   "uebernommen": 89,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -887,10 +887,10 @@
    "quelle": "Alpenverein Innsbruck",
    "url": "https://www.alpenverein.at/innsbruck/termine/index.php",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
-   "uebernommen": 0,
-   "fehler": "URLError: <urlopen error _ssl.c:1001: The handshake operation timed out>",
+   "strategie": "heuristik",
+   "gefunden": 10,
+   "uebernommen": 10,
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
@@ -1174,13 +1174,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 4,
-   "uebernommen": 0,
+   "uebernommen": 1,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 4
+    "ausserhalb des Zeitfensters": 3
    },
    "brauchtum": {}
   },
@@ -1203,8 +1203,8 @@
    "url": "https://www.standort-tirol.at/veranstaltungen",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 8,
-   "uebernommen": 2,
+   "gefunden": 7,
+   "uebernommen": 1,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1317,14 +1317,14 @@
    "url": "https://www.wasmachma.at/events/bundesland/tirol/flohmarkt",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 2,
+   "gefunden": 3,
    "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2
+    "kein Ort im Umkreis genannt": 3
    },
    "brauchtum": {}
   },
