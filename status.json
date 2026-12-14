@@ -1,25 +1,25 @@
 {
- "lauf": "2026-12-13T19:11:46+00:00",
- "termine": 1461,
+ "lauf": "2026-12-14T20:58:34+00:00",
+ "termine": 1451,
  "serientermine": 123,
- "neu": 91,
+ "neu": 82,
  "quellen_aktiv": 72,
- "quellen_mit_treffern": 39,
- "quellen_mit_fehler": 1,
+ "quellen_mit_treffern": 37,
+ "quellen_mit_fehler": 0,
  "quellen": [
   {
    "quelle": "Innsbruck Tourismus",
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 213,
-   "uebernommen": 191,
+   "gefunden": 216,
+   "uebernommen": 192,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 22
+    "kein Ort im Umkreis genannt": 24
    },
    "brauchtum": {
     "Volksmusik": 8,
@@ -32,8 +32,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 731,
-   "uebernommen": 716,
+   "gefunden": 727,
+   "uebernommen": 712,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -54,8 +54,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 247,
-   "uebernommen": 246,
+   "gefunden": 244,
+   "uebernommen": 243,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -72,24 +72,27 @@
    "url": "https://www.meinbezirk.at/event/innsbruck/list",
    "aktiv": true,
    "strategie": "meinbezirk",
-   "gefunden": 29,
+   "gefunden": 30,
    "uebernommen": 26,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
+    "ausserhalb: imst": 1,
     "kein Ort im Umkreis genannt": 3
    },
-   "brauchtum": {}
+   "brauchtum": {
+    "Blasmusik": 1
+   }
   },
   {
    "quelle": "Innsbruck Termine",
    "url": "https://www.innsbrucktermine.at",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 23,
-   "uebernommen": 23,
+   "gefunden": 21,
+   "uebernommen": 21,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -104,8 +107,8 @@
    "url": "https://www.eventfinder.at/veranstaltungen-innsbruck.php",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 61,
-   "uebernommen": 60,
+   "gefunden": 59,
+   "uebernommen": 58,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -121,14 +124,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 10,
-   "uebernommen": 7,
+   "uebernommen": 8,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2,
-    "ausserhalb: zell am ziller": 1
+    "kein Ort im Umkreis genannt": 2
    },
    "brauchtum": {}
   },
@@ -152,14 +154,14 @@
    "aktiv": true,
    "strategie": "microdata",
    "gefunden": 40,
-   "uebernommen": 35,
+   "uebernommen": 36,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 4,
-    "ausserhalb: kufstein": 1
+    "ausserhalb: kufstein": 1,
+    "ausserhalb des Zeitfensters": 3
    },
    "brauchtum": {}
   },
@@ -169,13 +171,13 @@
    "aktiv": true,
    "strategie": "congress",
    "gefunden": 208,
-   "uebernommen": 132,
+   "uebernommen": 131,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 75,
+    "ausserhalb des Zeitfensters": 76,
     "Universitaetsinterna": 1
    },
    "brauchtum": {
@@ -230,15 +232,13 @@
    "url": "https://www.diebaeckerei.at/programm",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 30,
-   "uebernommen": 28,
+   "gefunden": 27,
+   "uebernommen": 27,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 2
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -247,13 +247,13 @@
    "aktiv": true,
    "strategie": "ics",
    "gefunden": 83,
-   "uebernommen": 71,
+   "uebernommen": 70,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 12
+    "ausserhalb des Zeitfensters": 13
    },
    "brauchtum": {}
   },
@@ -432,8 +432,8 @@
    "url": "https://www.bierstindl.eu/veranstaltungen",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 13,
-   "uebernommen": 13,
+   "gefunden": 12,
+   "uebernommen": 12,
    "fehler": "",
    "grund": "",
    "hinweis": "War wegen abgebrochener Verbindungen abgeschaltet. Beim Nachpruefen antwortete der Server wieder und die Heuristik fand 18 Termine -- Kabarett und Theater im Haus.",
@@ -563,9 +563,9 @@
    "quelle": "Metropol Kino",
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
-   "strategie": "kino",
-   "gefunden": 9,
-   "uebernommen": 9,
+   "strategie": "",
+   "gefunden": 0,
+   "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -619,14 +619,16 @@
    "quelle": "DIAMETRALE",
    "url": "https://www.diametrale.at/program/",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
+   "strategie": "heuristik",
+   "gefunden": 243,
    "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "fehler": "",
    "grund": "",
    "hinweis": "Die Seite fuehrt das Archiv aller Ausgaben seit 2017; 242 von 243 Terminen liegen darum in der Vergangenheit. Kein Fehler.",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 243
+   },
    "brauchtum": {}
   },
   {
@@ -664,8 +666,8 @@
    "url": "https://www.haus-der-musik-innsbruck.at/kalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 7,
-   "uebernommen": 7,
+   "gefunden": 8,
+   "uebernommen": 8,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -795,8 +797,8 @@
    "url": "https://www.uibk.ac.at/de/events/",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 93,
-   "uebernommen": 88,
+   "gefunden": 95,
+   "uebernommen": 90,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -826,13 +828,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 11,
-   "uebernommen": 3,
+   "uebernommen": 4,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 8
+    "ausserhalb des Zeitfensters": 7
    },
    "brauchtum": {}
   },
@@ -841,14 +843,14 @@
    "url": "https://www.runme.at/laufkalender/tirol/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 33,
+   "gefunden": 34,
    "uebernommen": 7,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 25,
+    "kein Ort im Umkreis genannt": 26,
     "ausserhalb: pitztal": 1
    },
    "brauchtum": {}
@@ -933,13 +935,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 5,
-   "uebernommen": 3,
+   "uebernommen": 2,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 1,
+    "ausserhalb des Zeitfensters": 2,
     "Fliesstext statt Titel": 1
    },
    "brauchtum": {}
@@ -977,8 +979,8 @@
    "url": "https://www.patscherkofelbahn.at/events/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 53,
-   "uebernommen": 50,
+   "gefunden": 54,
+   "uebernommen": 51,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1316,12 +1318,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 1,
-   "uebernommen": 1,
+   "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "kein Ort im Umkreis genannt": 1
+   },
    "brauchtum": {}
   },
   {
