@@ -1,8 +1,8 @@
 {
- "lauf": "2026-12-16T00:28:46+00:00",
- "termine": 1433,
+ "lauf": "2026-12-16T15:29:34+00:00",
+ "termine": 1443,
  "serientermine": 123,
- "neu": 105,
+ "neu": 30,
  "quellen_aktiv": 72,
  "quellen_mit_treffern": 40,
  "quellen_mit_fehler": 0,
@@ -12,8 +12,8 @@
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 217,
-   "uebernommen": 193,
+   "gefunden": 216,
+   "uebernommen": 192,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -32,8 +32,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 719,
-   "uebernommen": 704,
+   "gefunden": 731,
+   "uebernommen": 716,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -54,8 +54,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 241,
-   "uebernommen": 240,
+   "gefunden": 239,
+   "uebernommen": 238,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -71,13 +71,13 @@
    "aktiv": true,
    "strategie": "meinbezirk",
    "gefunden": 30,
-   "uebernommen": 26,
+   "uebernommen": 25,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 4
+    "kein Ort im Umkreis genannt": 5
    },
    "brauchtum": {}
   },
@@ -102,8 +102,8 @@
    "url": "https://www.eventfinder.at/veranstaltungen-innsbruck.php",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 59,
-   "uebernommen": 58,
+   "gefunden": 60,
+   "uebernommen": 59,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -125,8 +125,7 @@
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 1,
-    "kein Ort im Umkreis genannt": 1
+    "kein Ort im Umkreis genannt": 2
    },
    "brauchtum": {}
   },
@@ -149,15 +148,15 @@
    "url": "https://www.olympiaworld.at/events-tickets/",
    "aktiv": true,
    "strategie": "microdata",
-   "gefunden": 43,
-   "uebernommen": 39,
+   "gefunden": 45,
+   "uebernommen": 40,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
     "ausserhalb: kufstein": 1,
-    "ausserhalb des Zeitfensters": 3
+    "ausserhalb des Zeitfensters": 4
    },
    "brauchtum": {}
   },
@@ -166,8 +165,8 @@
    "url": "https://www.cmi.at/de/veranstaltungskalender",
    "aktiv": true,
    "strategie": "congress",
-   "gefunden": 209,
-   "uebernommen": 132,
+   "gefunden": 210,
+   "uebernommen": 133,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -228,15 +227,13 @@
    "url": "https://www.diebaeckerei.at/programm",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 27,
-   "uebernommen": 22,
+   "gefunden": 29,
+   "uebernommen": 29,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 5
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -562,8 +559,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 11,
-   "uebernommen": 11,
+   "gefunden": 8,
+   "uebernommen": 8,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -795,8 +792,8 @@
    "url": "https://www.uibk.ac.at/de/events/",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 85,
-   "uebernommen": 80,
+   "gefunden": 86,
+   "uebernommen": 81,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1187,8 +1184,8 @@
    "url": "https://startup.tirol/events/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 3,
-   "uebernommen": 3,
+   "gefunden": 4,
+   "uebernommen": 4,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1217,15 +1214,13 @@
    "url": "https://www.mci.edu/de/hochschule/events",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 7,
+   "gefunden": 6,
    "uebernommen": 6,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 5,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 1
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -1316,14 +1311,16 @@
    "quelle": "wasmachma",
    "url": "https://www.wasmachma.at/events/bundesland/tirol/flohmarkt",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
+   "strategie": "heuristik",
+   "gefunden": 1,
    "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "kein Ort im Umkreis genannt": 1
+   },
    "brauchtum": {}
   },
   {

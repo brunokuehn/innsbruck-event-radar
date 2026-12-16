@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-12-16T00:28:46+00:00",
+ "erzeugt": "2026-12-16T15:29:34+00:00",
  "befunde": [
   {
    "dringlichkeit": "warnung",
@@ -123,8 +123,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 209,
-    "behalten": 132,
+    "gefunden": 210,
+    "behalten": 133,
     "fehler": ""
    }
   },
@@ -153,8 +153,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 27,
-    "behalten": 22,
+    "gefunden": 29,
+    "behalten": 29,
     "fehler": ""
    }
   },
@@ -293,8 +293,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 217,
-    "behalten": 193,
+    "gefunden": 216,
+    "behalten": 192,
     "fehler": ""
    }
   },
@@ -343,7 +343,7 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 7,
+    "gefunden": 6,
     "behalten": 6,
     "fehler": ""
    }
@@ -363,8 +363,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 11,
-    "behalten": 11,
+    "gefunden": 8,
+    "behalten": 8,
     "fehler": ""
    }
   },
@@ -423,8 +423,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 43,
-    "behalten": 39,
+    "gefunden": 45,
+    "behalten": 40,
     "fehler": ""
    }
   },
@@ -543,8 +543,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 3,
-    "behalten": 3,
+    "gefunden": 4,
+    "behalten": 4,
     "fehler": ""
    }
   },
@@ -553,8 +553,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 719,
-    "behalten": 704,
+    "gefunden": 731,
+    "behalten": 716,
     "fehler": ""
    }
   },
@@ -563,8 +563,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 241,
-    "behalten": 240,
+    "gefunden": 239,
+    "behalten": 238,
     "fehler": ""
    }
   },
@@ -663,8 +663,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 85,
-    "behalten": 80,
+    "gefunden": 86,
+    "behalten": 81,
     "fehler": ""
    }
   },
@@ -703,8 +703,8 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 59,
-    "behalten": 58,
+    "gefunden": 60,
+    "behalten": 59,
     "fehler": ""
    }
   },
@@ -734,7 +734,7 @@
     "tag": "2026-12-16",
     "zustand": "ok",
     "gefunden": 30,
-    "behalten": 26,
+    "behalten": 25,
     "fehler": ""
    }
   },
@@ -763,7 +763,7 @@
    "zuletzt": {
     "tag": "2026-12-16",
     "zustand": "ok",
-    "gefunden": 0,
+    "gefunden": 1,
     "behalten": 0,
     "fehler": ""
    }
