@@ -1,10 +1,10 @@
 {
- "lauf": "2026-12-14T20:58:34+00:00",
- "termine": 1451,
+ "lauf": "2026-12-16T00:28:46+00:00",
+ "termine": 1433,
  "serientermine": 123,
- "neu": 82,
+ "neu": 105,
  "quellen_aktiv": 72,
- "quellen_mit_treffern": 37,
+ "quellen_mit_treffern": 40,
  "quellen_mit_fehler": 0,
  "quellen": [
   {
@@ -12,8 +12,8 @@
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 216,
-   "uebernommen": 192,
+   "gefunden": 217,
+   "uebernommen": 193,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -32,8 +32,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 727,
-   "uebernommen": 712,
+   "gefunden": 719,
+   "uebernommen": 704,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -54,8 +54,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 244,
-   "uebernommen": 243,
+   "gefunden": 241,
+   "uebernommen": 240,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -63,9 +63,7 @@
    "verworfen": {
     "ausserhalb: mittenwald": 1
    },
-   "brauchtum": {
-    "Volksmusik": 1
-   }
+   "brauchtum": {}
   },
   {
    "quelle": "meinbezirk",
@@ -79,20 +77,17 @@
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb: imst": 1,
-    "kein Ort im Umkreis genannt": 3
+    "kein Ort im Umkreis genannt": 4
    },
-   "brauchtum": {
-    "Blasmusik": 1
-   }
+   "brauchtum": {}
   },
   {
    "quelle": "Innsbruck Termine",
    "url": "https://www.innsbrucktermine.at",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 21,
-   "uebernommen": 21,
+   "gefunden": 22,
+   "uebernommen": 22,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -130,7 +125,8 @@
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 2
+    "ausserhalb des Zeitfensters": 1,
+    "kein Ort im Umkreis genannt": 1
    },
    "brauchtum": {}
   },
@@ -153,8 +149,8 @@
    "url": "https://www.olympiaworld.at/events-tickets/",
    "aktiv": true,
    "strategie": "microdata",
-   "gefunden": 40,
-   "uebernommen": 36,
+   "gefunden": 43,
+   "uebernommen": 39,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -170,8 +166,8 @@
    "url": "https://www.cmi.at/de/veranstaltungskalender",
    "aktiv": true,
    "strategie": "congress",
-   "gefunden": 208,
-   "uebernommen": 131,
+   "gefunden": 209,
+   "uebernommen": 132,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -233,12 +229,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 27,
-   "uebernommen": 27,
+   "uebernommen": 22,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 5
+   },
    "brauchtum": {}
   },
   {
@@ -246,14 +244,14 @@
    "url": "https://www.treibhaus.at/programm.ics",
    "aktiv": true,
    "strategie": "ics",
-   "gefunden": 83,
-   "uebernommen": 70,
+   "gefunden": 82,
+   "uebernommen": 67,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 13
+    "ausserhalb des Zeitfensters": 15
    },
    "brauchtum": {}
   },
@@ -432,8 +430,8 @@
    "url": "https://www.bierstindl.eu/veranstaltungen",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 12,
-   "uebernommen": 12,
+   "gefunden": 13,
+   "uebernommen": 13,
    "fehler": "",
    "grund": "",
    "hinweis": "War wegen abgebrochener Verbindungen abgeschaltet. Beim Nachpruefen antwortete der Server wieder und die Heuristik fand 18 Termine -- Kabarett und Theater im Haus.",
@@ -563,9 +561,9 @@
    "quelle": "Metropol Kino",
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
-   "uebernommen": 0,
+   "strategie": "kino",
+   "gefunden": 11,
+   "uebernommen": 11,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -666,8 +664,8 @@
    "url": "https://www.haus-der-musik-innsbruck.at/kalender/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 8,
-   "uebernommen": 8,
+   "gefunden": 9,
+   "uebernommen": 9,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -783,8 +781,8 @@
    "url": "https://stadtbibliothek.innsbruck.gv.at/de/programm/veranstaltungskalender/5-0.html",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 5,
-   "uebernommen": 5,
+   "gefunden": 4,
+   "uebernommen": 4,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -797,8 +795,8 @@
    "url": "https://www.uibk.ac.at/de/events/",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 95,
-   "uebernommen": 90,
+   "gefunden": 85,
+   "uebernommen": 80,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -843,14 +841,14 @@
    "url": "https://www.runme.at/laufkalender/tirol/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 34,
+   "gefunden": 35,
    "uebernommen": 7,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 26,
+    "kein Ort im Umkreis genannt": 27,
     "ausserhalb: pitztal": 1
    },
    "brauchtum": {}
@@ -1189,8 +1187,8 @@
    "url": "https://startup.tirol/events/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 4,
-   "uebernommen": 4,
+   "gefunden": 3,
+   "uebernommen": 3,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1219,13 +1217,15 @@
    "url": "https://www.mci.edu/de/hochschule/events",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 6,
+   "gefunden": 7,
    "uebernommen": 6,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 5,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 1
+   },
    "brauchtum": {}
   },
   {
@@ -1316,16 +1316,14 @@
    "quelle": "wasmachma",
    "url": "https://www.wasmachma.at/events/bundesland/tirol/flohmarkt",
    "aktiv": true,
-   "strategie": "heuristik",
-   "gefunden": 1,
+   "strategie": "",
+   "gefunden": 0,
    "uebernommen": 0,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {
-    "kein Ort im Umkreis genannt": 1
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -1333,8 +1331,8 @@
    "url": "https://www.radlobby.at/tirol/radlboerse",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 3,
-   "uebernommen": 0,
+   "gefunden": 4,
+   "uebernommen": 1,
    "fehler": "",
    "grund": "",
    "hinweis": "Boersen im Maerz und April",
@@ -1349,8 +1347,8 @@
    "url": "https://www.markthalle-innsbruck.at",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 1,
-   "uebernommen": 0,
+   "gefunden": 3,
+   "uebernommen": 2,
    "fehler": "",
    "grund": "",
    "hinweis": "",
