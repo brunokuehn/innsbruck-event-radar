@@ -1,6 +1,12 @@
 {
- "erzeugt": "2026-12-17T11:03:32+00:00",
+ "erzeugt": "2026-12-18T10:39:08+00:00",
  "befunde": [
+  {
+   "dringlichkeit": "fehler",
+   "quelle": "IT-Syndikat",
+   "was": "seit diesem Lauf kaputt: URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "rat": "Seite im Browser oeffnen und vergleichen, was sich geaendert hat."
+  },
   {
    "dringlichkeit": "warnung",
    "quelle": "Standortagentur Tirol",
@@ -39,7 +45,7 @@
   "Airdrenaline": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 3,
     "behalten": 0,
@@ -49,17 +55,17 @@
   "Alpenverein Innsbruck": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 10,
-    "behalten": 10,
+    "behalten": 9,
     "fehler": ""
    }
   },
   "Alpenzoo": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 5,
     "behalten": 2,
@@ -69,7 +75,7 @@
   "Austria Climbing": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -79,7 +85,7 @@
   "Bergisel": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 2,
     "behalten": 2,
@@ -89,7 +95,7 @@
   "Bierstindl": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 13,
     "behalten": 13,
@@ -99,7 +105,7 @@
   "Bonanza Festival": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -109,17 +115,17 @@
   "Congress Messe Innsbruck": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 211,
-    "behalten": 133,
+    "gefunden": 210,
+    "behalten": 131,
     "fehler": ""
    }
   },
   "DIAMETRALE": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 243,
     "behalten": 0,
@@ -129,7 +135,7 @@
   "Dachsbau": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -139,17 +145,17 @@
   "Die Bäckerei": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 35,
-    "behalten": 35,
+    "gefunden": 36,
+    "behalten": 36,
     "fehler": ""
    }
   },
   "Festwochen Alte Musik": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -159,7 +165,7 @@
   "Flohmarkt-Termine": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 31,
     "behalten": 31,
@@ -169,17 +175,17 @@
   "Freizeit Tirol": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 10,
-    "behalten": 8,
+    "gefunden": 9,
+    "behalten": 7,
     "fehler": ""
    }
   },
   "Futterkutter": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -189,7 +195,7 @@
   "Galerie Thomas Flora": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 1,
     "behalten": 0,
@@ -199,7 +205,7 @@
   "Gans Anders": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 1,
     "behalten": 0,
@@ -209,7 +215,7 @@
   "Gemeinde Telfs": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -219,17 +225,17 @@
   "Haus der Musik": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 10,
-    "behalten": 10,
+    "gefunden": 9,
+    "behalten": 9,
     "fehler": ""
    }
   },
   "Heart of Noise": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 1,
     "behalten": 0,
@@ -239,7 +245,7 @@
   "IFFI Filmfestival": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -249,17 +255,17 @@
   "IT-Syndikat": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
-    "zustand": "ok",
-    "gefunden": 9,
+    "tag": "2026-12-18",
+    "zustand": "fehler",
+    "gefunden": 0,
     "behalten": 0,
-    "fehler": ""
+    "fehler": "URLError: <urlopen error [Errno 101] Network is unreachable>"
    }
   },
   "Impact Hub Tirol": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -269,27 +275,27 @@
   "Innsbruck Termine": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 23,
-    "behalten": 23,
+    "gefunden": 25,
+    "behalten": 25,
     "fehler": ""
    }
   },
   "Innsbruck Tourismus": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 219,
-    "behalten": 194,
+    "behalten": 162,
     "fehler": ""
    }
   },
   "KRAPOLDI": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 2,
     "behalten": 2,
@@ -299,7 +305,7 @@
   "Klangspuren Schwaz": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 25,
     "behalten": 3,
@@ -309,7 +315,7 @@
   "Kletterzentrum Innsbruck": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 11,
     "behalten": 4,
@@ -319,7 +325,7 @@
   "Laufkalender Tirol": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 35,
     "behalten": 7,
@@ -329,7 +335,7 @@
   "MCI": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 6,
     "behalten": 6,
@@ -339,7 +345,7 @@
   "Markthalle Innsbruck": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 3,
     "behalten": 2,
@@ -349,7 +355,7 @@
   "Metropol Kino": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 12,
     "behalten": 12,
@@ -359,7 +365,7 @@
   "Music Hall": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 28,
     "behalten": 28,
@@ -369,7 +375,7 @@
   "Nature Film Festival": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -379,7 +385,7 @@
   "Nordkette Vertical Run": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 1,
     "behalten": 1,
@@ -389,7 +395,7 @@
   "Nordkette Wetterleuchten": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 3,
     "behalten": 0,
@@ -399,7 +405,7 @@
   "Nähcafé": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -409,7 +415,7 @@
   "Olympiaworld": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 46,
     "behalten": 41,
@@ -419,17 +425,17 @@
   "Patscherkofelbahn": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 54,
-    "behalten": 51,
+    "gefunden": 55,
+    "behalten": 52,
     "fehler": ""
    }
   },
   "RadlBörse Tirol": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 4,
     "behalten": 1,
@@ -439,17 +445,17 @@
   "Repair-Cafe": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 4,
-    "behalten": 1,
+    "behalten": 0,
     "fehler": ""
    }
   },
   "Rosshütte Seefeld": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -459,7 +465,7 @@
   "Route66": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -469,7 +475,7 @@
   "Skibörse Innsbruck": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -479,7 +485,7 @@
   "Spielraum FabLab": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -489,7 +495,7 @@
   "Stadt Hall in Tirol": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -499,7 +505,7 @@
   "Stadt Innsbruck": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -509,7 +515,7 @@
   "Stadtbibliothek Innsbruck": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 3,
     "behalten": 3,
@@ -519,7 +525,7 @@
   "Standortagentur Tirol": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 6,
     "behalten": 1,
@@ -529,7 +535,7 @@
   "Startup.Tirol": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 3,
     "behalten": 3,
@@ -539,27 +545,27 @@
   "TT Events": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 735,
-    "behalten": 720,
+    "gefunden": 753,
+    "behalten": 739,
     "fehler": ""
    }
   },
   "TT Events Innsbruck-Land": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 236,
-    "behalten": 234,
+    "gefunden": 224,
+    "behalten": 222,
     "fehler": ""
    }
   },
   "Tante Emma": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -569,27 +575,27 @@
   "Tiroler Landesmuseen": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 14,
-    "behalten": 11,
+    "gefunden": 13,
+    "behalten": 10,
     "fehler": ""
    }
   },
   "Tiroler Landestheater": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 21,
-    "behalten": 21,
+    "gefunden": 17,
+    "behalten": 17,
     "fehler": ""
    }
   },
   "Tiroler Skiverband": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -599,7 +605,7 @@
   "Tonwerkstatt": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 3,
     "behalten": 3,
@@ -609,17 +615,17 @@
   "Treibhaus": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 82,
-    "behalten": 66,
+    "behalten": 65,
     "fehler": ""
    }
   },
   "Tribaun": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -629,7 +635,7 @@
   "Töpferei Kathrein": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 4,
     "behalten": 0,
@@ -639,27 +645,27 @@
   "UNCUT Kinoprogramm": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 10,
-    "behalten": 10,
+    "gefunden": 12,
+    "behalten": 12,
     "fehler": ""
    }
   },
   "Universität Innsbruck": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 81,
-    "behalten": 76,
+    "gefunden": 84,
+    "behalten": 80,
     "fehler": ""
    }
   },
   "Vorbrenner": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 63,
     "behalten": 0,
@@ -669,7 +675,7 @@
   "aut. architektur und tirol": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 6,
     "behalten": 5,
@@ -679,7 +685,7 @@
   "coffeekult": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -689,17 +695,17 @@
   "eventfinder": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 59,
-    "behalten": 57,
+    "gefunden": 58,
+    "behalten": 56,
     "fehler": ""
    }
   },
   "flohmarkt.at": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 15,
     "behalten": 15,
@@ -709,7 +715,7 @@
   "imkreis": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 26,
     "behalten": 0,
@@ -719,27 +725,27 @@
   "meinbezirk": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 30,
-    "behalten": 25,
+    "gefunden": 29,
+    "behalten": 24,
     "fehler": ""
    }
   },
   "p.m.k": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
-    "gefunden": 14,
-    "behalten": 14,
+    "gefunden": 13,
+    "behalten": 13,
     "fehler": ""
    }
   },
   "studio amano": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 0,
     "behalten": 0,
@@ -749,7 +755,7 @@
   "wasmachma": {
    "laeufe_erfasst": 30,
    "zuletzt": {
-    "tag": "2026-12-17",
+    "tag": "2026-12-18",
     "zustand": "ok",
     "gefunden": 1,
     "behalten": 0,
