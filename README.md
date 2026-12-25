@@ -4,7 +4,7 @@ Täglich gesammelte Veranstaltungstermine im Raum Innsbruck
 (Innsbruck plus rund 30 km). Dieses Repository enthält **nur die
 Ausgabe**; der Sammler liegt woanders.
 
-Stand: 2026-12-24 · **1367 Termine**, davon 75 neu seit dem letzten Lauf.
+Stand: 2026-12-25 · **1367 Termine**, davon 70 neu seit dem letzten Lauf.
 
 | Datei | Inhalt |
 |---|---|

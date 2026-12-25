@@ -1,8 +1,8 @@
 {
- "lauf": "2026-12-24T11:37:26+00:00",
+ "lauf": "2026-12-25T11:37:44+00:00",
  "termine": 1367,
  "serientermine": 123,
- "neu": 75,
+ "neu": 70,
  "quellen_aktiv": 72,
  "quellen_mit_treffern": 41,
  "quellen_mit_fehler": 1,
@@ -12,8 +12,8 @@
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 202,
-   "uebernommen": 184,
+   "gefunden": 201,
+   "uebernommen": 183,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -31,8 +31,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 726,
-   "uebernommen": 712,
+   "gefunden": 727,
+   "uebernommen": 713,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -53,8 +53,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 183,
-   "uebernommen": 181,
+   "gefunden": 178,
+   "uebernommen": 176,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -79,7 +79,9 @@
    "verworfen": {
     "kein Ort im Umkreis genannt": 3
    },
-   "brauchtum": {}
+   "brauchtum": {
+    "Blasmusik": 1
+   }
   },
   {
    "quelle": "Innsbruck Termine",
@@ -100,8 +102,8 @@
    "url": "https://www.eventfinder.at/veranstaltungen-innsbruck.php",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 60,
-   "uebernommen": 59,
+   "gefunden": 56,
+   "uebernommen": 55,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -119,13 +121,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 10,
-   "uebernommen": 7,
+   "uebernommen": 6,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
     "kein Ort im Umkreis genannt": 1,
+    "ausserhalb: pertisau": 1,
     "ausserhalb: reutte": 2
    },
    "brauchtum": {
@@ -306,7 +309,7 @@
    "strategie": "",
    "gefunden": 0,
    "uebernommen": 0,
-   "fehler": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "fehler": "",
    "grund": "",
    "hinweis": "Sehr schlanke Seite, Programm ueberwiegend ueber Instagram",
    "zeiten_nachgetragen": 0,
@@ -564,8 +567,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 12,
-   "uebernommen": 12,
+   "gefunden": 13,
+   "uebernommen": 13,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -592,8 +595,8 @@
    "url": "https://www.uncut.at/innsbruck/",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 11,
-   "uebernommen": 11,
+   "gefunden": 8,
+   "uebernommen": 8,
    "fehler": "",
    "grund": "",
    "hinweis": "Programm aller Innsbrucker Kinos fuer den laufenden Tag",
@@ -937,13 +940,13 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 5,
-   "uebernommen": 4,
+   "uebernommen": 3,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "Fliesstext statt Titel": 1
+    "ausserhalb des Zeitfensters": 2
    },
    "brauchtum": {}
   },
@@ -980,8 +983,8 @@
    "url": "https://www.patscherkofelbahn.at/events/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 56,
-   "uebernommen": 53,
+   "gefunden": 55,
+   "uebernommen": 52,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -1134,7 +1137,7 @@
    "strategie": "",
    "gefunden": 0,
    "uebernommen": 0,
-   "fehler": "",
+   "fehler": "HTTPError: HTTP Error 429: Too Many Requests",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
@@ -1349,12 +1352,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 2,
-   "uebernommen": 2,
+   "uebernommen": 1,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 1
+   },
    "brauchtum": {}
   },
   {
