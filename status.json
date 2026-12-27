@@ -1,29 +1,29 @@
 {
- "lauf": "2026-12-26T11:12:38+00:00",
- "termine": 1333,
+ "lauf": "2026-12-27T11:17:26+00:00",
+ "termine": 1341,
  "serientermine": 123,
- "neu": 58,
+ "neu": 69,
  "quellen_aktiv": 72,
- "quellen_mit_treffern": 37,
- "quellen_mit_fehler": 4,
+ "quellen_mit_treffern": 41,
+ "quellen_mit_fehler": 0,
  "quellen": [
   {
    "quelle": "Innsbruck Tourismus",
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 200,
-   "uebernommen": 182,
+   "gefunden": 196,
+   "uebernommen": 179,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 18
+    "kein Ort im Umkreis genannt": 17
    },
    "brauchtum": {
-    "Blasmusik": 2,
-    "Volksmusik": 8
+    "Volksmusik": 8,
+    "Blasmusik": 1
    }
   },
   {
@@ -31,8 +31,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 730,
-   "uebernommen": 716,
+   "gefunden": 725,
+   "uebernommen": 711,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -53,8 +53,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 175,
-   "uebernommen": 173,
+   "gefunden": 171,
+   "uebernommen": 169,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -79,18 +79,16 @@
    "verworfen": {
     "kein Ort im Umkreis genannt": 3
    },
-   "brauchtum": {
-    "Blasmusik": 1
-   }
+   "brauchtum": {}
   },
   {
    "quelle": "Innsbruck Termine",
    "url": "https://www.innsbrucktermine.at",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
-   "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "strategie": "heuristik",
+   "gefunden": 12,
+   "uebernommen": 12,
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
@@ -119,15 +117,22 @@
    "quelle": "Freizeit Tirol",
    "url": "https://www.freizeit-tirol.at/freizeit-events/eventkalender/",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
-   "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "strategie": "heuristik",
+   "gefunden": 10,
+   "uebernommen": 5,
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
-   "brauchtum": {}
+   "verworfen": {
+    "kein Ort im Umkreis genannt": 1,
+    "ausserhalb: pertisau": 1,
+    "ausserhalb: zell am ziller": 1,
+    "ausserhalb: reutte": 2
+   },
+   "brauchtum": {
+    "Blasmusik": 1
+   }
   },
   {
    "quelle": "Stadt Innsbruck",
@@ -147,14 +152,17 @@
    "quelle": "Olympiaworld",
    "url": "https://www.olympiaworld.at/events-tickets/",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
-   "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "strategie": "microdata",
+   "gefunden": 43,
+   "uebernommen": 38,
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb: kufstein": 1,
+    "ausserhalb des Zeitfensters": 4
+   },
    "brauchtum": {}
   },
   {
@@ -530,8 +538,8 @@
    "url": "https://www.landestheater.at/spielplan",
    "aktiv": true,
    "strategie": "landestheater",
-   "gefunden": 8,
-   "uebernommen": 8,
+   "gefunden": 6,
+   "uebernommen": 6,
    "fehler": "",
    "grund": "",
    "hinweis": "Die einzige Quelle, die gerendert geholt wird. Ohne Browser steht im HTML kein einziger Termin, mit Browser das ganze Programm -- gemessen 32.000 gegen 160.000 Zeichen. Geholt werden die naechsten 25 Vorstellungen; dahinter verbirgt eine Schaltflaeche \"MEHR LADEN\" den Rest der Spielzeit, und die verlangt einen Klick, den --dump-dom nicht geben kann. Ein mitwanderndes Fenster also, kein Saisonabzug.",
@@ -558,8 +566,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 13,
-   "uebernommen": 13,
+   "gefunden": 12,
+   "uebernommen": 12,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -687,14 +695,17 @@
    "quelle": "Klangspuren Schwaz",
    "url": "https://www.klangspuren.at/festival/festival-programm/",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
-   "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "strategie": "heuristik",
+   "gefunden": 25,
+   "uebernommen": 3,
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 21,
+    "Fliesstext statt Titel": 1
+   },
    "brauchtum": {}
   },
   {
