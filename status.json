@@ -1,25 +1,25 @@
 {
- "lauf": "2026-12-31T12:33:02+00:00",
- "termine": 1372,
+ "lauf": "2027-01-01T12:54:00+00:00",
+ "termine": 1413,
  "serientermine": 123,
- "neu": 56,
+ "neu": 111,
  "quellen_aktiv": 72,
- "quellen_mit_treffern": 39,
- "quellen_mit_fehler": 4,
+ "quellen_mit_treffern": 41,
+ "quellen_mit_fehler": 0,
  "quellen": [
   {
    "quelle": "Innsbruck Tourismus",
    "url": "https://www.innsbruck.info/events/d/alle.html",
    "aktiv": true,
    "strategie": "innsbruckinfo",
-   "gefunden": 202,
-   "uebernommen": 184,
+   "gefunden": 196,
+   "uebernommen": 179,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "kein Ort im Umkreis genannt": 18
+    "kein Ort im Umkreis genannt": 17
    },
    "brauchtum": {
     "Blasmusik": 1,
@@ -31,8 +31,8 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 754,
-   "uebernommen": 740,
+   "gefunden": 744,
+   "uebernommen": 730,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -53,14 +53,14 @@
    "url": "https://events.tt.com/veranstaltungen/innsbruck-land/alle-kategorien",
    "aktiv": true,
    "strategie": "ttevents",
-   "gefunden": 186,
-   "uebernommen": 179,
+   "gefunden": 182,
+   "uebernommen": 176,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb: mittenwald": 6,
+    "ausserhalb: mittenwald": 5,
     "ausserhalb des Zeitfensters": 1
    },
    "brauchtum": {}
@@ -71,12 +71,13 @@
    "aktiv": true,
    "strategie": "meinbezirk",
    "gefunden": 27,
-   "uebernommen": 24,
+   "uebernommen": 23,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
+    "ausserhalb: lienz": 1,
     "kein Ort im Umkreis genannt": 3
    },
    "brauchtum": {}
@@ -124,7 +125,7 @@
    "zeiten_nachgetragen": 0,
    "verworfen": {
     "kein Ort im Umkreis genannt": 1,
-    "ausserhalb: zell am ziller": 1,
+    "ausserhalb: pertisau": 1,
     "ausserhalb: reutte": 1
    },
    "brauchtum": {}
@@ -164,14 +165,14 @@
    "url": "https://www.cmi.at/de/veranstaltungskalender",
    "aktiv": true,
    "strategie": "congress",
-   "gefunden": 214,
-   "uebernommen": 131,
+   "gefunden": 213,
+   "uebernommen": 142,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 82,
+    "ausserhalb des Zeitfensters": 70,
     "Universitaetsinterna": 1
    },
    "brauchtum": {
@@ -242,15 +243,13 @@
    "url": "https://www.treibhaus.at/programm.ics",
    "aktiv": true,
    "strategie": "ics",
-   "gefunden": 85,
-   "uebernommen": 58,
+   "gefunden": 76,
+   "uebernommen": 76,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 27
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
@@ -534,8 +533,8 @@
    "url": "https://www.landestheater.at/spielplan",
    "aktiv": true,
    "strategie": "landestheater",
-   "gefunden": 2,
-   "uebernommen": 2,
+   "gefunden": 25,
+   "uebernommen": 25,
    "fehler": "",
    "grund": "",
    "hinweis": "Die einzige Quelle, die gerendert geholt wird. Ohne Browser steht im HTML kein einziger Termin, mit Browser das ganze Programm -- gemessen 32.000 gegen 160.000 Zeichen. Geholt werden die naechsten 25 Vorstellungen; dahinter verbirgt eine Schaltflaeche \"MEHR LADEN\" den Rest der Spielzeit, und die verlangt einen Klick, den --dump-dom nicht geben kann. Ein mitwanderndes Fenster also, kein Saisonabzug.",
@@ -562,8 +561,8 @@
    "url": "https://www.metropol-kino.at/kinoprogramm/metropol",
    "aktiv": true,
    "strategie": "kino",
-   "gefunden": 14,
-   "uebernommen": 14,
+   "gefunden": 15,
+   "uebernommen": 15,
    "fehler": "",
    "grund": "",
    "hinweis": "nur das Programm des laufenden Tages; Spielzeiten kommen clientseitig nach Auswahl eines Datums",
@@ -736,10 +735,10 @@
    "quelle": "KRAPOLDI",
    "url": "https://www.krapoldi.at/event/",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
-   "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "strategie": "heuristik",
+   "gefunden": 2,
+   "uebernommen": 2,
+   "fehler": "",
    "grund": "",
    "hinweis": "Zirkusfestival. Ausserhalb der Saison zeigt die Seite die Spielorte der letzten Ausgabe als Kacheln -- daher Ortsnamen mit altem Datum.",
    "zeiten_nachgetragen": 0,
@@ -780,9 +779,9 @@
    "quelle": "Stadtbibliothek Innsbruck",
    "url": "https://stadtbibliothek.innsbruck.gv.at/de/programm/veranstaltungskalender/5-0.html",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
-   "uebernommen": 0,
+   "strategie": "heuristik",
+   "gefunden": 4,
+   "uebernommen": 4,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -795,8 +794,8 @@
    "url": "https://www.uibk.ac.at/de/events/",
    "aktiv": true,
    "strategie": "jsonld",
-   "gefunden": 92,
-   "uebernommen": 88,
+   "gefunden": 101,
+   "uebernommen": 97,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -841,8 +840,8 @@
    "url": "https://www.runme.at/laufkalender/tirol/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 35,
-   "uebernommen": 7,
+   "gefunden": 34,
+   "uebernommen": 6,
    "fehler": "",
    "grund": "",
    "hinweis": "",
@@ -917,14 +916,16 @@
    "quelle": "Vorbrenner",
    "url": "https://vorbrenner.at/programm",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
+   "strategie": "vorbrenner",
+   "gefunden": 63,
    "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "fehler": "",
    "grund": "",
    "hinweis": "Festival im Herbst; ausserhalb der Saison steht dort wenig.",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 63
+   },
    "brauchtum": {}
   },
   {
@@ -974,15 +975,14 @@
    "url": "https://www.patscherkofelbahn.at/events/",
    "aktiv": true,
    "strategie": "heuristik",
-   "gefunden": 56,
-   "uebernommen": 53,
+   "gefunden": 52,
+   "uebernommen": 51,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
    "verworfen": {
-    "ausserhalb des Zeitfensters": 1,
-    "Fliesstext statt Titel": 2
+    "Fliesstext statt Titel": 1
    },
    "brauchtum": {}
   },
@@ -1006,12 +1006,14 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 3,
-   "uebernommen": 3,
+   "uebernommen": 1,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 2
+   },
    "brauchtum": {}
   },
   {
@@ -1048,14 +1050,18 @@
    "quelle": "Töpferei Kathrein",
    "url": "https://www.toepferei-ibk.at/kurse",
    "aktiv": true,
-   "strategie": "",
-   "gefunden": 0,
+   "strategie": "heuristik",
+   "gefunden": 4,
    "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {},
+   "verworfen": {
+    "ausserhalb des Zeitfensters": 1,
+    "Fliesstext statt Titel": 1,
+    "Hinweis der Seite statt Titel": 2
+   },
    "brauchtum": {}
   },
   {
@@ -1310,7 +1316,7 @@
    "strategie": "",
    "gefunden": 0,
    "uebernommen": 0,
-   "fehler": "URLError: <urlopen error timed out>",
+   "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
@@ -1339,14 +1345,12 @@
    "aktiv": true,
    "strategie": "heuristik",
    "gefunden": 2,
-   "uebernommen": 1,
+   "uebernommen": 2,
    "fehler": "",
    "grund": "",
    "hinweis": "",
    "zeiten_nachgetragen": 0,
-   "verworfen": {
-    "ausserhalb des Zeitfensters": 1
-   },
+   "verworfen": {},
    "brauchtum": {}
   },
   {
